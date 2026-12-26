@@ -1,5 +1,7 @@
 # local-ops-mcp
 
+[![CI](https://github.com/TRibrahimcck/local-ops-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/TRibrahimcck/local-ops-mcp/actions/workflows/ci.yml)
+
 Read-only local operations MCP server written in TypeScript. It exposes safe,
 inspection-only tools about the machine it runs on and uses **only built-in
 Node.js modules** (`os`, `net`, `dns/promises`). It never runs shell commands
